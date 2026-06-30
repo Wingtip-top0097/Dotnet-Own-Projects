@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "LZA/nyYzfqUpd5IbalmXgS5G4b9N9FyLnKIOLQyH1mY=",
+  "Source": "JwtLoginAuthenAuth",
+  "BasePath": "_content/JwtLoginAuthenAuth",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

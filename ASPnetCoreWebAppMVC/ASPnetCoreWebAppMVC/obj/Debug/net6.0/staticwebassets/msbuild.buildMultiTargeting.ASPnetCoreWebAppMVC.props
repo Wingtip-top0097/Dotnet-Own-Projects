@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ASPnetCoreWebAppMVC.props" />
+</Project>

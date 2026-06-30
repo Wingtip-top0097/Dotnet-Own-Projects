@@ -1,0 +1,75 @@
+﻿@page "/calculator"
+@using BlazorApp1.Data;
+@inject IJSRuntime JsRuntime
+<h3>Calculator</h3>
+@inject IEmployeesService empservice;
+
+<table class="table">
+	<thead>
+		<tr>
+			<td>First Value</td>
+			<td><input type="text" @bind="FirstValue" /></td>
+		</tr>
+		<tr>
+			<td>Second Value</td>
+			<td><input type="text" @bind="SecondValue" /></td>
+		</tr>
+		<tr>
+			<td></td>
+			<td>
+				<button class="btn btn-success" onclick="@AddWork">+</button>
+				<button class="btn btn-primary" @onclick="SubtractWork">-</button>
+				<button class="btn btn-warning" @onclick="MultiplyWork">*</button>
+				<button class="btn btn-danger" @onclick="DivisionWork">/</button>
+			</td>
+		</tr>
+	</thead>
+	<tbody>
+
+		<tr>
+			<td>Result</td>
+			<td><input type="text" @bind="Result" /></td>
+		</tr>
+	</tbody>
+</table>
+@code {
+	[Parameter]
+	public double FirstValue { get; set; }
+	[Parameter]
+	public double SecondValue { get; set; }
+	public double Result { get; set; }
+	protected override void OnInitialized()
+	{
+	}
+
+	protected override void OnParametersSet()
+	{
+		FirstValue = Convert.ToDouble(FirstValue);
+		SecondValue = Convert.ToDouble(SecondValue);
+	}
+
+	private void AddWork()
+	{
+		Result = FirstValue + SecondValue;
+	}
+	private void SubtractWork()
+	{
+		Result = FirstValue - SecondValue;
+	}
+	private void MultiplyWork()
+	{
+		Result = FirstValue * SecondValue;
+	}
+	private void DivisionWork()
+	{	
+		if (FirstValue <= 0 && SecondValue <= 0)
+		{
+			JsRuntime.InvokeAsync<string>("alert", "Value should greater than 0 zero");
+		}
+		else
+		{
+			Result = FirstValue / SecondValue;
+
+		}
+	}
+}

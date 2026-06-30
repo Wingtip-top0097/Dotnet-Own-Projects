@@ -1,0 +1,12 @@
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\bin\Debug\net6.0\AppLogger_pkg.deps.json
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\bin\Debug\net6.0\AppLogger_pkg.dll
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\bin\Debug\net6.0\AppLogger_pkg.pdb
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\AppLogger_pkg.csproj.AssemblyReference.cache
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\AppLogger_pkg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\AppLogger_pkg.AssemblyInfoInputs.cache
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\AppLogger_pkg.AssemblyInfo.cs
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\AppLogger_pkg.csproj.CoreCompileInputs.cache
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\AppLogger_pkg.dll
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\refint\AppLogger_pkg.dll
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\AppLogger_pkg.pdb
+C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\obj\Debug\net6.0\ref\AppLogger_pkg.dll

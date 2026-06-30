@@ -1,0 +1,14 @@
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\bin\Debug\net6.0\IO_ConsoleTesting.exe
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\bin\Debug\net6.0\IO_ConsoleTesting.deps.json
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\bin\Debug\net6.0\IO_ConsoleTesting.runtimeconfig.json
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\bin\Debug\net6.0\IO_ConsoleTesting.dll
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\bin\Debug\net6.0\IO_ConsoleTesting.pdb
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\IO_ConsoleTesting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\IO_ConsoleTesting.AssemblyInfoInputs.cache
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\IO_ConsoleTesting.AssemblyInfo.cs
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\IO_ConsoleTesting.csproj.CoreCompileInputs.cache
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\IO_ConsoleTesting.dll
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\refint\IO_ConsoleTesting.dll
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\IO_ConsoleTesting.pdb
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\IO_ConsoleTesting.genruntimeconfig.cache
+C:\Users\khushboo soni\source\repos\IO_ConsoleTesting\IO_ConsoleTesting\obj\Debug\net6.0\ref\IO_ConsoleTesting.dll

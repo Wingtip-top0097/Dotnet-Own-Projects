@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>applogger-ex-ks-1</PackageId>
+    <Title>AppLogger example 1</Title>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <PackageTags>logging, logger, logs, test</PackageTags>
+    <PackageProjectUrl>C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg</PackageProjectUrl>
+    <Product>AppLogger</Product>
+    <Company>Khushboo Soni</Company>
+    <Authors>Khushboo Soni</Authors>
+    <Description>library to log text to console</Description>
+  </PropertyGroup>
+
+</Project>

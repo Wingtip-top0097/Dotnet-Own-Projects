@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "lQg4u5cQW/oVCJ2JQ8kRk6FEDeI/fJjJ7XuO2XPcnb3mQho4vFYICD0R8O6Bw+C6J+3hCqbllK4XpW9uAxwouw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\khushboo soni\\source\\repos\\PaypalIntegretion\\PaypalIntegretion\\PaypalIntegretion.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khushboo soni\\.nuget\\packages\\newtonsoft.json\\7.0.1\\newtonsoft.json.7.0.1.nupkg.sha512",
+    "C:\\Users\\khushboo soni\\.nuget\\packages\\paypal\\1.9.1\\paypal.1.9.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Newtonsoft.Json 7.0.1' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net6.0'. This package may not be fully compatible with your project.",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'PayPal 1.9.1' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net6.0'. This package may not be fully compatible with your project.",
+      "libraryId": "PayPal",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
+}

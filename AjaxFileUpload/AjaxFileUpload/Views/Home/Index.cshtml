@@ -1,0 +1,51 @@
+﻿@{
+	ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+	<h1 class="display-4">Welcome</h1>
+	<p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<h3>Ajax Method FileUpload (FormData=>Iformfile)</h3>
+<hr />
+<div class="form-group">
+	<label for="pwd">File :</label>
+	<input type="file" class="form-control" id="FileUpload" placeholder="Please Upload files" name="file">
+</div>
+<input type="button" id="btnGet5" onclick="Uploadbtn()" class="btn btn-success" value="Upload" />
+<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+<script>
+	//$(document).ready(function(){
+
+	function Uploadbtn(){
+		var formData = new FormData();
+		var totalFiles = document.getElementById("FileUpload").files.length;
+		debugger;
+		for (var i = 0; i < totalFiles; i++) {
+			var file = document.getElementById("FileUpload").files[i];
+			formData.append("fileUpload", file);
+
+		}
+		$.ajax({
+			type: 'post',
+			url: '/Home/AjaxMethodFileUpload',
+			data: formData,
+			dataType: 'json',
+			contentType: false,
+			processData: false,
+			success: function (response) {
+				
+				alert("Hello:Your File Name Is: " + response.File);
+			},
+			failure: function (response) {
+				alert(response.responseText);
+			},
+			error: function (response) {
+				alert(response.responseText);
+			}
+		});
+	}
+
+		//});
+</script>

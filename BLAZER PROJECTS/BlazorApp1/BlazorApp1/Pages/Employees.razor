@@ -1,0 +1,44 @@
+﻿@page "/employees"
+@using BlazorApp1.Data;
+@inject IJSRuntime JsRuntime
+<h3>Employees</h3>
+@inject IEmployeesService empservice;
+<a class="btn btn-primary" href="editemployee/0"><i class="oi oi-plus"></i> Add</a>
+<table class="table">
+	<thead>
+		<tr>
+			<th>Id</th>
+			<th>Name</th>
+			<th>Action</th>
+		</tr>		
+	</thead>
+	<tbody>
+		@foreach (var item in empList)
+		{
+			<tr>
+				<td>@item.Id</td>
+				<td>@item.Name</td>
+				<td>
+					<a class="btn btn-primary" href="editemployee/@item.Id"><i class="oi oi-pencil"></i></a>
+					<button class="btn btn-danger" @onclick="@(e=>OnDelete(@item.Id))"><i class="oi oi-trash"></i></button></td>
+			</tr>
+		}	
+		
+	</tbody>
+</table>
+@code {
+	private List<Employess>? empList;
+	protected override void OnInitialized()
+	{
+		empList = empservice.GetEmployesses();
+	}
+
+	async Task OnDelete(Guid id)
+	{
+		bool confirmed = await JsRuntime.InvokeAsync<bool>("confirm", "Are you sure?");
+		if (confirmed)
+		{
+			empservice.DeleteEmployees(id);
+		}
+	}
+}

@@ -1,0 +1,7 @@
+C:\Users\khushboo soni\source\repos\WindowsServiceDailyMail\WindowsServiceDailyMail\bin\Debug\WindowsServiceDailyMail.exe.config
+C:\Users\khushboo soni\source\repos\WindowsServiceDailyMail\WindowsServiceDailyMail\bin\Debug\WindowsServiceDailyMail.exe
+C:\Users\khushboo soni\source\repos\WindowsServiceDailyMail\WindowsServiceDailyMail\bin\Debug\WindowsServiceDailyMail.pdb
+C:\Users\khushboo soni\source\repos\WindowsServiceDailyMail\WindowsServiceDailyMail\obj\Debug\WindowsServiceDailyMail.csproj.AssemblyReference.cache
+C:\Users\khushboo soni\source\repos\WindowsServiceDailyMail\WindowsServiceDailyMail\obj\Debug\WindowsServiceDailyMail.csproj.CoreCompileInputs.cache
+C:\Users\khushboo soni\source\repos\WindowsServiceDailyMail\WindowsServiceDailyMail\obj\Debug\WindowsServiceDailyMail.exe
+C:\Users\khushboo soni\source\repos\WindowsServiceDailyMail\WindowsServiceDailyMail\obj\Debug\WindowsServiceDailyMail.pdb

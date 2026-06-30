@@ -1,0 +1,33 @@
+﻿@page "/todoitem"
+@using BlazorApp1.Data
+
+<PageTitle>ToDo</PageTitle>
+<ul>
+	@foreach (var item in Todos)
+	{
+		<li>@item.ToDo</li>
+	}				
+</ul>
+<input	@bind="NewTodo" placeholder="what do you need to do ?"/>
+<input	@bind="DueDate" placeholder="due Date"/>
+<button @onclick="Save">Save</button>
+@if (!string.IsNullOrEmpty(NewTodo))
+{
+	<p>@NewTodo Due :@DueDate?.ToShortDateString()</p>
+}
+
+@code{
+	private List<TodoItem> Todos = new();
+	private string NewTodo = string.Empty;
+	private DateTime? DueDate;	
+	private void Save(){
+		if (string.IsNullOrEmpty(NewTodo)) return;
+
+		Todos.Add(new TodoItem
+		{
+			ToDo=NewTodo
+		});
+		NewTodo = string.Empty;
+		DueDate = null;
+	}
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImportDataFromExcel", "ImportDataFromExcel\ImportDataFromExcel.csproj", "{2ED4FEF5-02DF-4972-9ABA-3679AB93521F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2ED4FEF5-02DF-4972-9ABA-3679AB93521F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ED4FEF5-02DF-4972-9ABA-3679AB93521F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ED4FEF5-02DF-4972-9ABA-3679AB93521F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ED4FEF5-02DF-4972-9ABA-3679AB93521F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C434E36E-EC18-46BB-965E-AE5325629BA8}
+	EndGlobalSection
+EndGlobal

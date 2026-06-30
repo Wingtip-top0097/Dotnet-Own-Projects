@@ -1,0 +1,94 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <br/>
+    <section class="content" style="background-color:white">
+    <div class="row">
+    <div class="col-xs-12">
+    <div id="calendar" style="width: 1200px; margin-left: 105px;">
+    </div>
+    </div>
+
+    </div>
+    </section>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/3.10.2/fullcalendar.min.css" rel="stylesheet" />
+    <script src='https://fullcalendar.io/js/fullcalendar-2.1.1/lib/moment.min.js'></script>
+    <script src='https://fullcalendar.io/js/fullcalendar-2.1.1/lib/jquery.min.js'></script>
+    <script src="https://fullcalendar.io/js/fullcalendar-2.1.1/lib/jquery-ui.custom.min.js"></script>
+    <script src='https://fullcalendar.io/js/fullcalendar-2.1.1/fullcalendar.min.js'></script>
+
+<script type="text/javascript">
+        $(document).ready(function () {
+            $(document).ready(function () {
+                InitializeCalendar();
+            });
+            function InitializeCalendar() {
+                debugger;
+                $.ajax({
+                    type: "POST",
+                    //contentType: "application/json",
+                url: "Home/GetCalendarDataFromDatabase",
+                    dataType: "json",
+                    success: function (data) {
+                        debugger;
+
+                        $('#calendar').empty();
+                        $('#calendar').fullCalendar({
+                            header: {
+                                left: 'prev,next today',
+                                center: 'title',
+                                right: 'month,agendaWeek,agendaDay'
+                            },
+                            //weekNumbers: true,
+                            height: 600,
+                            width: 100,
+                            allDayText: 'Events',
+                            selectable: true,
+                            overflow: 'auto',
+                            editable: true,
+                            firstDay: 1,
+                            slotEventOverlap: true,
+                            events: $.map(data.d, function (item, i) {
+                               
+                                //-- here is the event details to show in calendar view.. the data is retrieved via ajax call will be accessed here
+                                var eventStartDate = new Date(parseInt(item.slotStartTime.substr(6)));
+                                var eventEndDate = new Date(parseInt(item.slotEndTime.substr(6)));
+
+                                var event = new Object();
+                                event.id = item.slotID;
+                                //event.start = new Date(eventStartDate.getFullYear(), eventStartDate.getMonth(), eventStartDate.getDate(), eventStartDate.getHours(), 0, 0, 0);
+                                //event.end = new Date(eventEndDate.getFullYear(), eventEndDate.getMonth(), eventEndDate.getDate(), eventEndDate.getHours() + 1, 0, 0, 0);
+                                event.start = eventStartDate;
+                              //  event.end = eventEndDate;
+
+                                event.title = formatAMPM(eventStartDate) + "-" + formatAMPM(eventEndDate);
+                                //event.allDay = item.AllDayEvent;
+                                event.backgroundColor = item.color;
+                                event.allDay= true;
+                                return event;
+                            })
+                        });
+                    },
+                    error: function (XMLHttpRequest, textStatus, errorThrown) {
+                        //-- log error
+                    }
+                });
+            }
+        })
+        function formatAMPM(date) {
+            var hours = date.getHours();
+            var minutes = date.getMinutes();
+            var ampm = hours >= 12 ? 'pm' : 'am';
+            hours = hours % 12;
+            hours = hours ? hours : 12; // the hour '0' should be '12'
+            minutes = minutes < 10 ? '0' + minutes : minutes;
+            var strTime = hours + ':' + minutes + ' ' + ampm;
+            return strTime;
+        }
+    </script>

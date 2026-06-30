@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32922.545
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FCMmobileNotification", "FCMmobileNotification\FCMmobileNotification.csproj", "{591AA875-36A1-46FB-AD77-6011EF6C7B0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{591AA875-36A1-46FB-AD77-6011EF6C7B0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{591AA875-36A1-46FB-AD77-6011EF6C7B0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{591AA875-36A1-46FB-AD77-6011EF6C7B0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{591AA875-36A1-46FB-AD77-6011EF6C7B0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18B6F18C-DF42-4E4C-B45B-6A0EB13977BA}
+	EndGlobalSection
+EndGlobal

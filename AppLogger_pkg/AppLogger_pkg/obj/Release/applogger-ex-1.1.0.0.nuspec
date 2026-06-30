@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>applogger-ex-1</id>
+    <version>1.0.0</version>
+    <title>AppLogger example 1</title>
+    <authors>Khushboo Soni</authors>
+    <projectUrl>file:///C:/Users/khushboo soni/source/repos/AppLogger_pkg/AppLogger_pkg</projectUrl>
+    <description>library to log text to console</description>
+    <tags>logging, logger, logs, test</tags>
+    <dependencies>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\khushboo soni\source\repos\AppLogger_pkg\AppLogger_pkg\bin\Release\net6.0\AppLogger_pkg.dll" target="lib\net6.0\AppLogger_pkg.dll" />
+  </files>
+</package>

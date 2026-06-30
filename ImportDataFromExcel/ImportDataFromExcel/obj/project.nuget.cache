@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "2YJszpjItUPw5AtBrXrRvVGJa6ZtY77cNzsIw1O2iW75rJqLidMSretWvHuWybas8T+t4d26/5OJmcf+0BUxhA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\khushboo soni\\source\\repos\\ImportDataFromExcel\\ImportDataFromExcel\\ImportDataFromExcel.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khushboo soni\\.nuget\\packages\\exceldatareader\\3.6.0\\exceldatareader.3.6.0.nupkg.sha512",
+    "C:\\Users\\khushboo soni\\.nuget\\packages\\exceldatareader.dataset\\3.6.0\\exceldatareader.dataset.3.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

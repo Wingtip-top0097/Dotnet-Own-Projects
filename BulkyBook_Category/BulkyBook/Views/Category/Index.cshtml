@@ -1,0 +1,60 @@
+﻿@model IEnumerable<Category>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<div class="container p-3">
+    <div class="row pt-3">
+        <div class="col-sm-6">
+            <h2 class="text-primary">Category List</h2>
+        </div>
+        <div class="col-sm-6 text-end">
+            <a asp-controller="Category" asp-action="Create" class="btn btn-primary">+ Add New Category</a>
+        </div>
+</div>
+
+<table class="table table-bordered table-striped" style="width:100%">
+    <thead>
+        <tr>
+            <th>Category Name</th>
+            <th>Display Order</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+       @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.DisplayOrder</td>
+                <td>
+                    <div class="w-75 btn-group" role="group">
+                            <a asp-controller="Category" asp-action="Edit" asp-route-id="@item.Id"><i class="fa fa-pencil-square text-bg-primary"></i>edit</a>&nbsp;&nbsp;
+                            <a asp-route-id="@item.Id" onclick="DeleteEvent(@item.Id)"><i class="bi bi-trash text-danger"></i>Del</a>
+
+                    </div>
+                </td>
+            </tr>
+
+        }
+    </tbody>
+</table>
+
+</div>
+<script>
+    function DeleteEvent(id){
+        debugger;
+        if(confirm("Do you sure want to delete this data ?")){
+            $.post("/Category/Delete", { id: id }, function (result) {
+                if(result){
+                    alert("Deleted Successfully");
+                }else{
+                    alert("Some error occured");
+                }
+            })      
+        }else{
+
+        }
+    }
+</script>
+

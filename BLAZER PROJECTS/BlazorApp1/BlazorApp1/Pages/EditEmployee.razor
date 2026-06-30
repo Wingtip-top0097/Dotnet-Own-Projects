@@ -1,0 +1,49 @@
+﻿@page "/editemployee/{id}"
+@using BlazorApp1.Data;
+@inject IEmployeesService empservice;
+@inject NavigationManager navigation
+<h3>@(empobj.Id == Guid.Empty ? "Add" : "Edit") Employees</h3>
+
+<EditForm Model="empobj" OnSubmit="SubmitForm">
+	<div class="form-group">
+		<label>Id</label>
+		<input type="text" class="form-control" name="id" value="@empobj.Id" readonly />
+	</div>
+	<div class="form-group">
+		<label>Name</label>
+		<InputText name="name" class="form-control" @bind-Value="@empobj.Name"></InputText>
+	</div>
+
+	<button type="submit" class="btn btn-primary">@(empobj.Id == Guid.Empty ? "Submit" : "Update")</button>
+
+</EditForm>
+
+@code {
+	[Parameter]
+	public string id { get; set; }
+	private Employess empobj;
+	protected override void OnInitialized()
+	{
+		if (string.IsNullOrEmpty(id) || id == "0")
+		{
+			empobj = new Employess();
+		}
+		else
+		{
+			empobj = empservice.GetEmployessesById(Guid.Parse(id));
+		}
+	}
+	private void SubmitForm()
+	{
+		if (empobj.Id == Guid.Empty)
+		{
+			empservice.AddEmployee(empobj);
+		}
+		else
+		{
+			empservice.UpdateEmployee(empobj);
+
+		}
+		navigation.NavigateTo("employees");
+	}
+}
